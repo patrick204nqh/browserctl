@@ -29,7 +29,7 @@ Gem::Specification.new do |s| # rubocop:disable Metrics/BlockLength
   s.executables   = %w[browserd browserctl]
   s.require_paths = ["lib"]
 
-  s.add_dependency "ferrum",   "~> 0.15"
+  s.add_dependency "ferrum",   ">= 0.15", "< 2.0"
   s.add_dependency "nokogiri", "~> 1.16"
   s.add_dependency "optimist", "~> 3.1"
 
